@@ -1,0 +1,48 @@
+/* Universal selector */
+* {
+    font-style: italic;
+    color:pink;
+
+}
+
+/*type selector*/
+p {
+    font-style:italic;
+    background-color: blue;
+}
+h3 {
+    text-align: center;
+
+}
+
+/*id selector */
+#para {
+    text-align: center;
+}
+
+/*class selector */
+.title {
+    color: blue;
+}
+
+.red {
+    background-color: black;
+}
+
+/*group selctor*/
+h1,h3,h5{
+    color: chocolate;
+}
+
+/*attribute selector*/
+input[type="email"] {
+    font-family: cursive;
+    background-color: #d3d3d3;
+}
+
+/*descedant selector*/
+div p{
+    background-color: whitesmoke;
+    font-size: 18px;
+}
+

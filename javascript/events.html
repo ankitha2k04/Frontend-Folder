@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Listener</title>
+    <style>
+        body {
+            height: 200vh;
+        }
+        #mydiv {
+            width: 80px;
+            height: 100px;
+            background-color: aqua;
+        }
+    </style>
+</head>
+<body>
+    <h1>Event Listener</h1>
+    <h2>Mouse Events</h2>
+    <div id="mydiv"></div>
+     <br>
+     <br>
+     <input type="text">
+
+    <br>
+    <br>
+
+    <form>
+        <label>Enter Name:</label>
+        <input type="text" id=""name>
+        <br>
+        <br>
+        <button type="submit">Submit</button>
+    </form>
+    <script>
+        target = document.getElementById('mydiv');
+
+        target.addEventListener('click', () => {
+             target.style.backgroundColor = "red";
+        });
+           target.addEventListener('dblclick', () => {
+             target.style.backgroundColor = "yellow";
+        });
+          target.addEventListener('mouseover', () => {
+             target.style.backgroundColor = "blue";
+        });
+         target.addEventListener('mouseout', () => {
+             target.style.backgroundColor = "aqua";
+        });
+
+         target.addEventListener('mousemove', (e) => {
+             target.innerText = `The value of X: ${e.offsetX} & the value of Y: ${e.offsetY}`;
+        });
+      
+
+        i = document.querySelector("input");
+
+        i.addEventListener('keydown', (e) => {
+            console.log("The key pressed is: ", e.key);
+        })
+        
+        i.addEventListener('keyup', (e) => {
+            console.log("The key up is: ", e.key);
+        })
+
+
+        
+        i.addEventListener('keypress', (e) => {
+            const  pattern = /^[a-zA-Z]$/;
+            
+            if(!pattern.test(e.key)) {
+                e.preventDefault();
+            }
+        })
+
+
+
+        f = document.querySelector("form");
+        f.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert("Form is Submitted SuccessFully");
+        })
+
+        i.addEventListener('blur', () => {
+            console.log("Input lost focus");
+        })
+
+         i.addEventListener('focus', () => {
+            console.log("Input  focused");
+        })
+
+        i.addEventListener('change', (e) => {
+            console.log(`Input changed to:  ${e.target.value}`);
+        })
+
+        
+        i.addEventListener('input', (e) => {
+            console.log(`current input:  ${e.target.value}`);
+        })
+
+
+        window.addEventListener('DOMContentLoaded', () => {
+            alert("Conetnt Loaded");
+        });
+
+         window.addEventListener('resize', () => {
+            alert("resized");
+        });
+
+         window.addEventListener('scroll', () => {
+            alert("scrolled");
+        });
+
+    </script>
+</body>
+</html>

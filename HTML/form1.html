@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <form>
+    <h1>Student Registration Form </h1>
+    <fieldset>
+        <legend>Personal Information</legend>
+            <label for="Username">Full Name:</label>
+             <input type="text" id="Username" placeholder="Enter your name" name="username"> 
+             <br>
+             <br>
+              <label for="email">Email:</label>
+             <input type="email" id="email" placeholder="Email" name="email"> 
+             <br>
+             <br>
+               <label for="Pass">Password:</label>
+             <input type="password" id="Pass"  name="password" > 
+             <br>
+             <br>
+               <label for="Phone">Phone:</label> </label>
+             <input type="number" id="Phone" placeholder="10 digit Number" name="phone" > 
+             <br>
+             <br>
+               <label for="wesite">Wesite:</label>
+             <input type="url" id="wesite" placeholder="https://example.com" name="website" > 
+             <br>
+             <br>
+               <label for="s">Search Course: </label>
+             <input type="search" id="s" placeholder="search" name="search.." > 
+             <br>
+             <br>
+     </fieldset>
+    <fieldset>
+        <legend>Other Details</legend>
+              <label for="age">Age:</label>
+             <input type="number" id="age" name="age" min="1" max="100"> 
+             <br>
+             <br>
+               <label for="date">Date of birth:: </label>
+             <input type="date" id="date"  name="date" > 
+             <br>
+             <br>
+               <label for="time">Preferred Time: </label>
+             <input type="time" id="time"  name="time" > 
+             <br>
+             <br>
+               <label for="meet">EMeeting Date & Time: </label>
+             <input type="datetime-local" id="meet" name="meeting" > 
+             <br>
+             <br>
+               <label for="Pass">Gender: </label>
+             <input type="radio" id="Pass">Male
+              <input type="radio" id="Pass">FeMale
+             <br>
+             <br>
+             <label for="tt">Hobbies: </label>
+             <input type="checkbox" id="tt" name="cb" > Reading
+             <input type="checkbox" id="tt" name="cb" > Sports
+             <br>
+             <br>
+            <label for="m">Favorite color: </label>
+             <input type="color" id="m" name="color" > 
+             <br>
+             <br>
+            <label for="mee">Skill Level: </label>
+             <input type="range" id="mee" name="skill level" min="5" max="100" value="5" > 
+             <br>
+             <br>
+     </fieldset>
+     <fieldset>
+        <legend>Selection</legend>
+        <label for="tech">Course</label>
+             <select id="tech" name="Techstack" >
+                <option value="html">Html</option>
+                <option value="Css">Css</option>
+                <option value="js">Js</option>
+                <option value="React">React</option>
+             </select>
+             <br>
+             <br>
+        <label for="city">City:</label>
+            <input type="text" id="city" name="city"> 
+            <br>
+            <br>
+            <label for="photo">Upload Photo:</label>
+            <input type="file" id="photo" accept=".jpg"> 
+            <br>
+            <br>
+     </fieldset>
+
+     <fieldset>
+        <legend>Comments</legend>
+        <textarea id="Comments" name="comments" rows="5" cols="40" placeholder="Enter comments.."></textarea> 
+     </fieldset>
+
+     <input type="submit">
+            <input type="reset" value="cancel">
+            <input type="button" value="disabled" disabled>disabled
+</form>
+</body>
+</html>

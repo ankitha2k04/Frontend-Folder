@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manpulating Attributes</title>
+</head>
+<body>
+    <a href="https://kodnest.com" title="click" target="_self">Welcome To Kodnest</a>
+    <br>
+    <button onclick="setFun()">SetAttribute</button>
+    <button onclick="getFun()">GetAttribute</button>
+    <button onclick="removeFun()">RemoveAttribute</button>
+
+
+    <script>
+        attr = document.querySelector("a");
+
+        function setFun() {
+            attr.setAttribute('href' , 'https://vtu.ac.in')
+            attr.innerText ="Welcome to Vtu"
+        }
+
+        function getFun() {
+           alert(attr.getAttribute('href'));
+        }
+
+        function removeFun() {
+            attr.removeAttribute('href');
+        }
+    </script>
+</body>
+</html>
